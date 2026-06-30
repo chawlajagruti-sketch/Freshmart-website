@@ -1,0 +1,734 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FreshMart - Organic & Fresh Grocery Store</title>
+    <meta name="description" content="Shop fresh vegetables, fruits, dairy, bakery, meat, and beverages at FreshMart. Premium quality grocery delivery at your doorstep.">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- Preloader -->
+    <div class="preloader" id="preloader">
+        <div class="loader">
+            <div class="spinner"></div>
+            <h2>Fresh<span>Mart</span></h2>
+            <p>Loading Freshness...</p>
+        </div>
+    </div>
+
+    <!-- Navigation Bar -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#home" class="logo">
+                <i class="fa-solid fa-leaf"></i> Fresh<span>Mart</span>
+            </a>
+            
+            <ul class="nav-menu" id="nav-menu">
+                <li><a href="#home" class="nav-link active">Home</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#categories" class="nav-link">Categories</a></li>
+                <li><a href="#products" class="nav-link">Products</a></li>
+                <li><a href="#offers" class="nav-link">Offers</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+
+            <div class="nav-actions">
+                <div class="search-box">
+                    <input type="text" placeholder="Search groceries..." id="search-input">
+                    <button id="search-btn"><i class="fa-solid fa-magnifying-glass"></i></button>
+                </div>
+                <div class="cart-icon" id="cart-toggle-btn">
+                    <i class="fa-solid fa-basket-shopping"></i>
+                    <span class="cart-count" id="cart-count">0</span>
+                </div>
+                <div class="hamburger" id="hamburger">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Home Hero Section with Full-screen Background Video -->
+    <section class="hero" id="home">
+        <div class="video-container">
+            <video autoplay loop muted playsinline id="hero-video">
+                <source src="videos/hero-bg.mp4" type="video/mp4">
+                Your browser does not support HTML5 video.
+            </video>
+            <div class="video-overlay"></div>
+        </div>
+        <div class="hero-content">
+            <span class="hero-badge"><i class="fa-solid fa-sparkles"></i> 100% Organic & Fresh Products</span>
+            <h1>Fresh Groceries<br>Delivered To Your <span>Doorstep</span></h1>
+            <p>We source the finest, freshest, and healthiest organic products directly from local farms. Experience premium quality at unbeatable prices.</p>
+            <div class="hero-buttons">
+                <a href="#products" class="btn btn-primary">Shop Now <i class="fa-solid fa-arrow-right"></i></a>
+                <a href="#offers" class="btn btn-secondary">View Deals</a>
+            </div>
+        </div>
+        <div class="scroll-down">
+            <a href="#about"><i class="fa-solid fa-chevron-down animate-bounce"></i></a>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about" id="about">
+        <div class="section-container">
+            <div class="about-grid">
+                <div class="about-text-content">
+                    <span class="sub-title">Why FreshMart?</span>
+                    <h2>Nourishing Families with <span>Freshness & Care</span></h2>
+                    <p>Founded in 2026, FreshMart is dedicated to providing high-quality, sustainable, and ethically sourced organic groceries. We bridge the gap between hard-working farmers and conscious consumers, ensuring clean food for everyone.</p>
+                    
+                    <div class="features-list">
+                        <div class="feature-item">
+                            <div class="feature-icon"><i class="fa-solid fa-seedling"></i></div>
+                            <div class="feature-text">
+                                <h3>Direct From Farms</h3>
+                                <p>Harvested daily and delivered fresh, retaining absolute nutrient density.</p>
+                            </div>
+                        </div>
+                        <div class="feature-item">
+                            <div class="feature-icon"><i class="fa-solid fa-truck-fast"></i></div>
+                            <div class="feature-text">
+                                <h3>Express Delivery</h3>
+                                <p>Super fast contact-less delivery within 2 hours of placing order.</p>
+                            </div>
+                        </div>
+                        <div class="feature-item">
+                            <div class="feature-icon"><i class="fa-solid fa-rotate-left"></i></div>
+                            <div class="feature-text">
+                                <h3>Easy Return Policy</h3>
+                                <p>Not happy with freshness? We offer a no-questions-asked instant return.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-image-content">
+                    <div class="image-wrapper">
+                        <!-- We will place a high-quality fresh vegetables image here -->
+                        <img src="images/categories/vegetables.png" alt="Fresh Vegetables Harvest" id="about-img">
+                        <div class="floating-badge">
+                            <span class="badge-number">100%</span>
+                            <span class="badge-text">Organic Certified</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Categories Section -->
+    <section class="categories" id="categories">
+        <div class="section-container">
+            <div class="section-header">
+                <span class="sub-title">Our Collections</span>
+                <h2>Explore <span>Categories</span></h2>
+                <div class="header-divider"></div>
+            </div>
+
+            <div class="category-grid">
+                <!-- Category 1 -->
+                <div class="category-card" data-category="fruits">
+                    <div class="category-image">
+                        <img src="images/categories/fruits.png" alt="Fresh Fruits">
+                    </div>
+                    <div class="category-info">
+                        <h3>Fresh Fruits</h3>
+                        <p>Sweet & Juicy</p>
+                        <a href="#products" class="category-btn" onclick="filterCategory('fruits')">Explore <i class="fa-solid fa-arrow-right"></i></a>
+                    </div>
+                </div>
+
+                <!-- Category 2 -->
+                <div class="category-card" data-category="vegetables">
+                    <div class="category-image">
+                        <img src="images/categories/vegetables.png" alt="Fresh Vegetables">
+                    </div>
+                    <div class="category-info">
+                        <h3>Organic Vegetables</h3>
+                        <p>Crisp & Healthy</p>
+                        <a href="#products" class="category-btn" onclick="filterCategory('vegetables')">Explore <i class="fa-solid fa-arrow-right"></i></a>
+                    </div>
+                </div>
+
+                <!-- Category 3 -->
+                <div class="category-card" data-category="dairy">
+                    <div class="category-image">
+                        <img src="images/categories/dairy.png" alt="Dairy Products">
+                    </div>
+                    <div class="category-info">
+                        <h3>Dairy & Eggs</h3>
+                        <p>Farm Fresh Daily</p>
+                        <a href="#products" class="category-btn" onclick="filterCategory('dairy')">Explore <i class="fa-solid fa-arrow-right"></i></a>
+                    </div>
+                </div>
+
+                <!-- Category 4 -->
+                <div class="category-card" data-category="bakery">
+                    <div class="category-image">
+                        <img src="images/categories/bakery.png" alt="Bakery Items">
+                    </div>
+                    <div class="category-info">
+                        <h3>Bakery & Bread</h3>
+                        <p>Freshly Oven-Baked</p>
+                        <a href="#products" class="category-btn" onclick="filterCategory('bakery')">Explore <i class="fa-solid fa-arrow-right"></i></a>
+                    </div>
+                </div>
+
+                <!-- Category 5 -->
+                <div class="category-card" data-category="meat">
+                    <div class="category-image">
+                        <img src="images/categories/meat.png" alt="Fresh Meat">
+                    </div>
+                    <div class="category-info">
+                        <h3>Premium Meat</h3>
+                        <p>Ethically Sourced</p>
+                        <a href="#products" class="category-btn" onclick="filterCategory('meat')">Explore <i class="fa-solid fa-arrow-right"></i></a>
+                    </div>
+                </div>
+
+                <!-- Category 6 -->
+                <div class="category-card" data-category="beverages">
+                    <div class="category-image">
+                        <img src="images/categories/beverages.png" alt="Beverages">
+                    </div>
+                    <div class="category-info">
+                        <h3>Beverages</h3>
+                        <p>Refreshing Juices & Teas</p>
+                        <a href="#products" class="category-btn" onclick="filterCategory('beverages')">Explore <i class="fa-solid fa-arrow-right"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Products Section -->
+    <section class="products" id="products">
+        <div class="section-container">
+            <div class="section-header">
+                <span class="sub-title">Organic Market</span>
+                <h2>Our Featured <span>Products</span></h2>
+                <div class="header-divider"></div>
+            </div>
+
+            <!-- Category Filter Tabs -->
+            <div class="filter-tabs">
+                <button class="filter-btn active" data-filter="all">All Items</button>
+                <button class="filter-btn" data-filter="fruits">Fruits</button>
+                <button class="filter-btn" data-filter="vegetables">Vegetables</button>
+                <button class="filter-btn" data-filter="dairy">Dairy</button>
+                <button class="filter-btn" data-filter="bakery">Bakery</button>
+                <button class="filter-btn" data-filter="meat">Meat</button>
+                <button class="filter-btn" data-filter="beverages">Beverages</button>
+            </div>
+
+            <!-- Product Grid -->
+            <div class="product-grid" id="product-grid">
+                <!-- Product 1: Apple -->
+                <div class="product-card" data-category="fruits" data-name="organic fuji apple">
+                    <span class="product-badge badge-sale">Sale</span>
+                    <div class="product-image">
+                        <img src="images/products/apple.png" alt="Organic Fuji Apple">
+                        <div class="product-actions">
+                            <button class="quick-view-btn" title="Quick View"><i class="fa-regular fa-eye"></i></button>
+                            <button class="wishlist-btn" title="Wishlist"><i class="fa-regular fa-heart"></i></button>
+                        </div>
+                    </div>
+                    <div class="product-details">
+                        <div class="rating">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star-half-stroke"></i>
+                            <span>(4.8)</span>
+                        </div>
+                        <h3>Organic Fuji Apples</h3>
+                        <div class="price-container">
+                            <span class="current-price">$3.99/lb</span>
+                            <span class="old-price">$4.99</span>
+                        </div>
+                        <button class="add-to-cart-btn" data-id="p1" data-name="Organic Fuji Apples" data-price="3.99" data-img="images/products/apple.png">
+                            <i class="fa-solid fa-cart-plus"></i> Add to Cart
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Product 2: Broccoli -->
+                <div class="product-card" data-category="vegetables" data-name="fresh organic broccoli">
+                    <span class="product-badge badge-organic">Organic</span>
+                    <div class="product-image">
+                        <img src="images/products/broccoli.png" alt="Fresh Organic Broccoli">
+                        <div class="product-actions">
+                            <button class="quick-view-btn" title="Quick View"><i class="fa-regular fa-eye"></i></button>
+                            <button class="wishlist-btn" title="Wishlist"><i class="fa-regular fa-heart"></i></button>
+                        </div>
+                    </div>
+                    <div class="product-details">
+                        <div class="rating">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <span>(5.0)</span>
+                        </div>
+                        <h3>Fresh Organic Broccoli</h3>
+                        <div class="price-container">
+                            <span class="current-price">$2.49/lb</span>
+                        </div>
+                        <button class="add-to-cart-btn" data-id="p2" data-name="Fresh Organic Broccoli" data-price="2.49" data-img="images/products/broccoli.png">
+                            <i class="fa-solid fa-cart-plus"></i> Add to Cart
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Product 3: Milk -->
+                <div class="product-card" data-category="dairy" data-name="fresh whole milk">
+                    <span class="product-badge badge-fresh">Fresh</span>
+                    <div class="product-image">
+                        <img src="images/products/milk.png" alt="Fresh Whole Milk">
+                        <div class="product-actions">
+                            <button class="quick-view-btn" title="Quick View"><i class="fa-regular fa-eye"></i></button>
+                            <button class="wishlist-btn" title="Wishlist"><i class="fa-regular fa-heart"></i></button>
+                        </div>
+                    </div>
+                    <div class="product-details">
+                        <div class="rating">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star-half-stroke"></i>
+                            <span>(4.7)</span>
+                        </div>
+                        <h3>Fresh Whole Milk (1 Gallon)</h3>
+                        <div class="price-container">
+                            <span class="current-price">$4.25</span>
+                        </div>
+                        <button class="add-to-cart-btn" data-id="p3" data-name="Fresh Whole Milk" data-price="4.25" data-img="images/products/milk.png">
+                            <i class="fa-solid fa-cart-plus"></i> Add to Cart
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Product 4: Croissant -->
+                <div class="product-card" data-category="bakery" data-name="fresh baked croissants">
+                    <span class="product-badge badge-fresh">Fresh</span>
+                    <div class="product-image">
+                        <img src="images/products/croissant.png" alt="Butter Croissants">
+                        <div class="product-actions">
+                            <button class="quick-view-btn" title="Quick View"><i class="fa-regular fa-eye"></i></button>
+                            <button class="wishlist-btn" title="Wishlist"><i class="fa-regular fa-heart"></i></button>
+                        </div>
+                    </div>
+                    <div class="product-details">
+                        <div class="rating">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <span>(4.9)</span>
+                        </div>
+                        <h3>Butter Croissants (4-Pack)</h3>
+                        <div class="price-container">
+                            <span class="current-price">$5.99</span>
+                        </div>
+                        <button class="add-to-cart-btn" data-id="p4" data-name="Butter Croissants" data-price="5.99" data-img="images/products/croissant.png">
+                            <i class="fa-solid fa-cart-plus"></i> Add to Cart
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Product 5: Steak -->
+                <div class="product-card" data-category="meat" data-name="ribeye beef steak">
+                    <span class="product-badge badge-sale">Sale</span>
+                    <div class="product-image">
+                        <img src="images/products/steak.png" alt="Ribeye Beef Steak">
+                        <div class="product-actions">
+                            <button class="quick-view-btn" title="Quick View"><i class="fa-regular fa-eye"></i></button>
+                            <button class="wishlist-btn" title="Wishlist"><i class="fa-regular fa-heart"></i></button>
+                        </div>
+                    </div>
+                    <div class="product-details">
+                        <div class="rating">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                            <span>(4.2)</span>
+                        </div>
+                        <h3>Premium Ribeye Beef Steak</h3>
+                        <div class="price-container">
+                            <span class="current-price">$14.99/lb</span>
+                            <span class="old-price">$18.99</span>
+                        </div>
+                        <button class="add-to-cart-btn" data-id="p5" data-name="Ribeye Beef Steak" data-price="14.99" data-img="images/products/steak.png">
+                            <i class="fa-solid fa-cart-plus"></i> Add to Cart
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Product 6: Juice -->
+                <div class="product-card" data-category="beverages" data-name="fresh orange juice">
+                    <span class="product-badge badge-organic">Organic</span>
+                    <div class="product-image">
+                        <img src="images/products/juice.png" alt="Fresh Orange Juice">
+                        <div class="product-actions">
+                            <button class="quick-view-btn" title="Quick View"><i class="fa-regular fa-eye"></i></button>
+                            <button class="wishlist-btn" title="Wishlist"><i class="fa-regular fa-heart"></i></button>
+                        </div>
+                    </div>
+                    <div class="product-details">
+                        <div class="rating">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star-half-stroke"></i>
+                            <span>(4.6)</span>
+                        </div>
+                        <h3>Fresh Squeezed Orange Juice</h3>
+                        <div class="price-container">
+                            <span class="current-price">$4.49</span>
+                        </div>
+                        <button class="add-to-cart-btn" data-id="p6" data-name="Fresh Orange Juice" data-price="4.49" data-img="images/products/juice.png">
+                            <i class="fa-solid fa-cart-plus"></i> Add to Cart
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Product 7: Avocado -->
+                <div class="product-card" data-category="vegetables" data-name="ripe hass avocado">
+                    <span class="product-badge badge-fresh">Fresh</span>
+                    <div class="product-image">
+                        <img src="images/products/avocado.png" alt="Ripe Hass Avocado">
+                        <div class="product-actions">
+                            <button class="quick-view-btn" title="Quick View"><i class="fa-regular fa-eye"></i></button>
+                            <button class="wishlist-btn" title="Wishlist"><i class="fa-regular fa-heart"></i></button>
+                        </div>
+                    </div>
+                    <div class="product-details">
+                        <div class="rating">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <span>(4.9)</span>
+                        </div>
+                        <h3>Ripe Hass Avocados (3-Pack)</h3>
+                        <div class="price-container">
+                            <span class="current-price">$3.49</span>
+                        </div>
+                        <button class="add-to-cart-btn" data-id="p7" data-name="Ripe Hass Avocados" data-price="3.49" data-img="images/products/avocado.png">
+                            <i class="fa-solid fa-cart-plus"></i> Add to Cart
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Product 8: Strawberry -->
+                <div class="product-card" data-category="fruits" data-name="sweet red strawberry">
+                    <span class="product-badge badge-sale">Sale</span>
+                    <div class="product-image">
+                        <img src="images/products/strawberry.png" alt="Sweet Red Strawberries">
+                        <div class="product-actions">
+                            <button class="quick-view-btn" title="Quick View"><i class="fa-regular fa-eye"></i></button>
+                            <button class="wishlist-btn" title="Wishlist"><i class="fa-regular fa-heart"></i></button>
+                        </div>
+                    </div>
+                    <div class="product-details">
+                        <div class="rating">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <span>(5.0)</span>
+                        </div>
+                        <h3>Sweet Red Strawberries (1lb)</h3>
+                        <div class="price-container">
+                            <span class="current-price">$2.99</span>
+                            <span class="old-price">$3.99</span>
+                        </div>
+                        <button class="add-to-cart-btn" data-id="p8" data-name="Sweet Red Strawberries" data-price="2.99" data-img="images/products/strawberry.png">
+                            <i class="fa-solid fa-cart-plus"></i> Add to Cart
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Offers Section with Sliding Carousels -->
+    <section class="offers" id="offers">
+        <div class="section-container">
+            <div class="section-header">
+                <span class="sub-title">Big Savings</span>
+                <h2>Deals of the <span>Week</span></h2>
+                <div class="header-divider"></div>
+            </div>
+
+            <!-- Offers Slider Wrapper -->
+            <div class="slider-container">
+                <div class="slides-wrapper" id="slides-wrapper">
+                    <!-- Slide 1 -->
+                    <div class="slide active" style="background: linear-gradient(135deg, rgba(16, 185, 129, 0.95), rgba(4, 120, 87, 0.95)), url('images/categories/fruits.png') no-repeat center center/cover;">
+                        <div class="slide-content">
+                            <span class="discount-badge">50% OFF</span>
+                            <h2>Fresh Organic Fruit Basket</h2>
+                            <p>Get a handpicked, premium assortment of organic seasonal fruits. Sweetness guaranteed!</p>
+                            
+                            <!-- Countdown Timer -->
+                            <div class="countdown-timer" id="timer-1">
+                                <div class="timer-box"><span class="days">00</span><p>Days</p></div>
+                                <div class="timer-box"><span class="hours">00</span><p>Hrs</p></div>
+                                <div class="timer-box"><span class="minutes">00</span><p>Mins</p></div>
+                                <div class="timer-box"><span class="seconds">00</span><p>Secs</p></div>
+                            </div>
+
+                            <a href="#products" class="btn btn-white" onclick="filterCategory('fruits')">Claim Deal Now <i class="fa-solid fa-tag"></i></a>
+                        </div>
+                    </div>
+
+                    <!-- Slide 2 -->
+                    <div class="slide" style="background: linear-gradient(135deg, rgba(34, 197, 94, 0.95), rgba(21, 128, 61, 0.95)), url('images/categories/vegetables.png') no-repeat center center/cover;">
+                        <div class="slide-content">
+                            <span class="discount-badge">30% OFF</span>
+                            <h2>Healthy Greens Combo Pack</h2>
+                            <p>Stock up on vitamin-packed broccoli, spinach, and avocado. Fuel your wellness journey.</p>
+                            
+                            <!-- Countdown Timer -->
+                            <div class="countdown-timer" id="timer-2">
+                                <div class="timer-box"><span class="days">00</span><p>Days</p></div>
+                                <div class="timer-box"><span class="hours">00</span><p>Hrs</p></div>
+                                <div class="timer-box"><span class="minutes">00</span><p>Mins</p></div>
+                                <div class="timer-box"><span class="seconds">00</span><p>Secs</p></div>
+                            </div>
+
+                            <a href="#products" class="btn btn-white" onclick="filterCategory('vegetables')">Claim Deal Now <i class="fa-solid fa-tag"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Slider Controls -->
+                <button class="slider-btn prev-btn" id="prev-slide"><i class="fa-solid fa-chevron-left"></i></button>
+                <button class="slider-btn next-btn" id="next-slide"><i class="fa-solid fa-chevron-right"></i></button>
+
+                <!-- Slider Dots -->
+                <div class="slider-dots" id="slider-dots">
+                    <span class="dot active" data-index="0"></span>
+                    <span class="dot" data-index="1"></span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact" id="contact">
+        <div class="section-container">
+            <div class="section-header">
+                <span class="sub-title">Get In Touch</span>
+                <h2>Contact <span>Us</span></h2>
+                <div class="header-divider"></div>
+            </div>
+
+            <div class="contact-grid">
+                <div class="contact-info-cards">
+                    <div class="info-card">
+                        <div class="info-icon"><i class="fa-solid fa-location-dot"></i></div>
+                        <div class="info-details">
+                            <h3>Main Store Address</h3>
+                            <p>123 Fresh Way, Green Valley, NY 10001</p>
+                        </div>
+                    </div>
+                    <div class="info-card">
+                        <div class="info-icon"><i class="fa-solid fa-phone"></i></div>
+                        <div class="info-details">
+                            <h3>Call/WhatsApp</h3>
+                            <p>+1 (555) 019-2834</p>
+                            <p>+1 (555) 019-5678</p>
+                        </div>
+                    </div>
+                    <div class="info-card">
+                        <div class="info-icon"><i class="fa-solid fa-envelope"></i></div>
+                        <div class="info-details">
+                            <h3>Email Addresses</h3>
+                            <p>support@freshmart.com</p>
+                            <p>wholesale@freshmart.com</p>
+                        </div>
+                    </div>
+                    <div class="info-card">
+                        <div class="info-icon"><i class="fa-solid fa-clock"></i></div>
+                        <div class="info-details">
+                            <h3>Operating Hours</h3>
+                            <p>Mon - Sat: 7:00 AM - 10:00 PM</p>
+                            <p>Sunday: 8:00 AM - 8:00 PM</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="contact-form-wrapper">
+                    <h3>Send Us A Message</h3>
+                    <form id="contact-form" novalidate>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="name">Full Name *</label>
+                                <input type="text" id="name" required placeholder="John Doe">
+                                <span class="error-msg" id="name-error">Name is required</span>
+                            </div>
+                            <div class="form-group">
+                                <label for="email">Email Address *</label>
+                                <input type="email" id="email" required placeholder="john@example.com">
+                                <span class="error-msg" id="email-error">Enter a valid email address</span>
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label for="subject">Subject</label>
+                            <input type="text" id="subject" placeholder="Feedback, Wholesale Enquiry...">
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Message *</label>
+                            <textarea id="message" rows="5" required placeholder="Type your message here..."></textarea>
+                            <span class="error-msg" id="message-error">Message cannot be empty</span>
+                        </div>
+                        <button type="submit" class="btn btn-primary" id="form-submit-btn">
+                            Send Message <i class="fa-solid fa-paper-plane"></i>
+                        </button>
+                    </form>
+                    <div class="form-success-alert" id="form-success-alert">
+                        <i class="fa-solid fa-circle-check"></i>
+                        <h4>Message Sent Successfully!</h4>
+                        <p>Thank you for reaching out. We will get back to you within 24 hours.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Embedded Map Placeholder -->
+            <div class="map-container">
+                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3022.4282387132174!2d-73.98731968459384!3d40.75493097932688!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1m3!1d3022.4282387132174!2d-73.98731968459384!3d40.75493097932688!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1m3!1d3022.4282387132174!2d-73.98731968459384!3d40.75493097932688!3d40.75493097932688!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1m3!1d3022.4282387132174!2d-73.98731968459384!3d40.75493097932688!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1m3!1d3022.4282387132174!2d-73.98731968459384!3d40.75493097932688!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1m3!1d3022.4282387132174!2d-73.98731968459384!3d40.75493097932688!3d40.75493097932688!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1m3!1d3022.4282387132174!2d-73.98731968459384!3d40.75493097932688!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1m3!1d3022.4282387132174!2d-73.98731968459384!3d40.75493097932688!5m2!1sen!2sus" width="100%" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer Section -->
+    <footer class="footer">
+        <div class="section-container">
+            <div class="footer-grid">
+                <div class="footer-col brand-col">
+                    <a href="#home" class="logo">
+                        <i class="fa-solid fa-leaf"></i> Fresh<span>Mart</span>
+                    </a>
+                    <p>Your premium marketplace for fresh, organic, and ethically sourced groceries. Nourishing your family is our top priority.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+                        <a href="#"><i class="fa-brands fa-twitter"></i></a>
+                        <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                        <a href="#"><i class="fa-brands fa-pinterest-p"></i></a>
+                    </div>
+                </div>
+
+                <div class="footer-col">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#about">About Us</a></li>
+                        <li><a href="#categories">Shop Categories</a></li>
+                        <li><a href="#products">Featured Products</a></li>
+                        <li><a href="#offers">Special Offers</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h3>Categories</h3>
+                    <ul>
+                        <li><a href="#products" onclick="filterCategory('fruits')">Fruits</a></li>
+                        <li><a href="#products" onclick="filterCategory('vegetables')">Vegetables</a></li>
+                        <li><a href="#products" onclick="filterCategory('dairy')">Dairy & Eggs</a></li>
+                        <li><a href="#products" onclick="filterCategory('bakery')">Bakery Items</a></li>
+                        <li><a href="#products" onclick="filterCategory('meat')">Premium Meat</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col newsletter-col">
+                    <h3>Newsletter</h3>
+                    <p>Subscribe to receive news, recipe ideas, and exclusive discount coupons.</p>
+                    <form class="newsletter-form" id="newsletter-form">
+                        <input type="email" placeholder="Your Email Address" required id="newsletter-email">
+                        <button type="submit"><i class="fa-solid fa-paper-plane"></i></button>
+                    </form>
+                    <div class="newsletter-success" id="newsletter-success">
+                        <i class="fa-solid fa-circle-check"></i> Subscribed successfully!
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="section-container footer-bottom-flex">
+                <p>&copy; 2026 FreshMart Grocery Store. All Rights Reserved. Designed for Excellence.</p>
+                <div class="payment-methods">
+                    <i class="fa-brands fa-cc-visa"></i>
+                    <i class="fa-brands fa-cc-mastercard"></i>
+                    <i class="fa-brands fa-cc-paypal"></i>
+                    <i class="fa-brands fa-cc-apple-pay"></i>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Shopping Cart Drawer (Sidebar) -->
+    <div class="cart-drawer" id="cart-drawer">
+        <div class="cart-drawer-header">
+            <h3><i class="fa-solid fa-basket-shopping"></i> Your Basket</h3>
+            <button class="cart-close-btn" id="cart-close-btn"><i class="fa-solid fa-xmark"></i></button>
+        </div>
+        
+        <!-- Cart Items Container -->
+        <div class="cart-items-container" id="cart-items-container">
+            <!-- Dynamic Items will be rendered here by JS -->
+            <div class="empty-cart-message" id="empty-cart-message">
+                <i class="fa-solid fa-basket-shopping"></i>
+                <p>Your basket is currently empty.</p>
+                <a href="#products" class="btn btn-primary" id="continue-shopping-btn">Shop Products</a>
+            </div>
+        </div>
+
+        <!-- Cart Summary -->
+        <div class="cart-drawer-footer" id="cart-drawer-footer">
+            <div class="cart-summary-line">
+                <span>Subtotal</span>
+                <span id="cart-subtotal">$0.00</span>
+            </div>
+            <div class="cart-summary-line">
+                <span>Shipping Delivery</span>
+                <span class="free-shipping">FREE</span>
+            </div>
+            <div class="cart-summary-line total-line">
+                <span>Total</span>
+                <span id="cart-total">$0.00</span>
+            </div>
+            <button class="btn btn-primary btn-checkout" id="checkout-btn">Proceed To Checkout <i class="fa-solid fa-credit-card"></i></button>
+        </div>
+    </div>
+    
+    <!-- Cart Overlay backdrop -->
+    <div class="cart-overlay" id="cart-overlay"></div>
+
+    <!-- Custom JS -->
+    <script src="js/script.js"></script>
+</body>
+</html>
